@@ -633,7 +633,7 @@ a.btn-copy{text-decoration:none}
 /* mobil: rubriken uppe i himlen, resten nere */
 @media(max-width:640px){
   .hero{align-items:stretch;min-height:86vh}
-  .hero::after{background:linear-gradient(180deg,rgba(247,244,239,.35) 0%,rgba(247,244,239,0) 30%,rgba(14,44,56,0) 42%,rgba(14,44,56,.6) 58%,rgba(14,44,56,.9) 100%)}
+  .hero::after{background:linear-gradient(180deg,rgba(247,244,239,.35) 0%,rgba(247,244,239,0) 30%,rgba(14,44,56,0) 100%)}
   .hero-content{display:flex;flex-direction:column;padding:72px 20px 52px}
   .hero h1{color:var(--sea-deep);font-size:2.6rem;line-height:1.05;margin:0 0 auto;text-shadow:0 1px 18px rgba(255,255,255,.55);max-width:12ch}
   .hero-loc{margin-top:28px;font-size:.95rem}
@@ -642,6 +642,15 @@ a.btn-copy{text-decoration:none}
   .brand{font-size:1.3rem}
   .lang-switch{padding-left:0;margin-left:auto}
   .lang-switch button{padding:4px 3px;font-size:.62rem}
+  .hero{min-height:0;display:block}
+  .hero-img,.hero::after{bottom:auto;height:64vh}
+  .hero-content{padding:72px 0 0;display:block}
+  .hero h1{margin:0;padding:0 20px;min-height:calc(64vh - 72px)}
+  .hero-bottom{background:var(--limestone);color:var(--ink);padding:24px 20px 48px}
+  .hero-bottom .hero-loc{margin-top:0;color:var(--sea-deep)}
+  .hero-bottom .hero-facts{color:var(--ink-soft)}
+  .hero-bottom .btn-ghost{color:var(--sea-deep)!important;border-color:rgba(19,39,45,.25)!important}
+  .hero-lic{color:var(--ink-soft)}
 }
 /* ===== moderna effekter 2026 ===== */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .85s cubic-bezier(.16,.7,.3,1),transform .85s cubic-bezier(.16,.7,.3,1);will-change:opacity,transform}
@@ -696,6 +705,7 @@ header.nav.scrolled{background:rgba(243,237,226,.95);box-shadow:0 8px 34px -14px
   <div class="hero-lic" data-i18n="hero_lic">Registrerat turistboende · VFT-MA-18698</div>
   <div class="hero-content">
     <h1 data-i18n="hero_title">Vakna upp ovanför Medelhavet</h1>
+    <div class="hero-bottom">
     <div class="hero-loc" data-i18n="hero_loc">◈ Renoverat penthouse · Privat takpool · Panoramautsikt över havet</div>
     <div class="hero-facts">
       <span data-i18n="hero_f1">◗ 4 gäster</span>
@@ -707,6 +717,7 @@ header.nav.scrolled{background:rgba(243,237,226,.95);box-shadow:0 8px 34px -14px
     <div class="hero-cta">
       <a href="#ansok" class="btn btn-gold" data-i18n="hero_cta1">Se lediga datum &amp; boka</a>
       <a href="#bilder" class="btn btn-ghost" style="color:var(--limestone-2);border-color:rgba(255,255,255,.4)" data-i18n="hero_cta2">Se boendet</a>
+    </div>
     </div>
   </div>
 </section>
